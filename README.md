@@ -4,13 +4,11 @@
 
 ## About me
 
-Hi, I'm Paromita, a final-year Computer Science student at **BRAC University**, Bangladesh.
+Hi, I'm Paromita, a final-year Computer Science student at **BRAC University**, Bangladesh, graduating in February 2027.
 
-<table>
-<tr><td><b>Researching</b></td><td>Security and privacy in split learning</td></tr>
-<tr><td><b>Building</b></td><td>Deep learning models for images and text, and full-stack web apps</td></tr>
-<tr><td><b>Graduating</b></td><td>February 2027</td></tr>
-</table>
+My main interest is **machine learning security**. In my thesis, I study how attackers can pull private data out of split learning systems, and how to stop them. My next goal is to publish my first research paper.
+
+I also like building things from start to finish. I have trained deep learning models that read MRI scans and social media posts, and built web apps with Laravel and React. In my courses I worked on a compiler, a file system journal and a 3D game.
 
 ## Research
 
