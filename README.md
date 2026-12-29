@@ -43,16 +43,16 @@ Also: **[EduConnect](https://github.com/Paromita44/EduConnect-)**, a school mana
 
 ## Tools
 
-<img src="https://img.shields.io/badge/Python-0E3B3C?style=for-the-badge&logo=python&logoColor=F3C567" alt="Python">
-<img src="https://img.shields.io/badge/C-0E3B3C?style=for-the-badge&logo=c&logoColor=F3C567" alt="C">
-<img src="https://img.shields.io/badge/PHP-0E3B3C?style=for-the-badge&logo=php&logoColor=F3C567" alt="PHP">
-<img src="https://img.shields.io/badge/JavaScript-0E3B3C?style=for-the-badge&logo=javascript&logoColor=F3C567" alt="JavaScript"><br>
-<img src="https://img.shields.io/badge/PyTorch-0E3B3C?style=for-the-badge&logo=pytorch&logoColor=F3C567" alt="PyTorch">
-<img src="https://img.shields.io/badge/scikit--learn-0E3B3C?style=for-the-badge&logo=scikitlearn&logoColor=F3C567" alt="scikit-learn">
-<img src="https://img.shields.io/badge/pandas-0E3B3C?style=for-the-badge&logo=pandas&logoColor=F3C567" alt="pandas">
-<img src="https://img.shields.io/badge/NumPy-0E3B3C?style=for-the-badge&logo=numpy&logoColor=F3C567" alt="NumPy"><br>
-<img src="https://img.shields.io/badge/Laravel-0E3B3C?style=for-the-badge&logo=laravel&logoColor=F3C567" alt="Laravel">
-<img src="https://img.shields.io/badge/React-0E3B3C?style=for-the-badge&logo=react&logoColor=F3C567" alt="React">
-<img src="https://img.shields.io/badge/Node.js-0E3B3C?style=for-the-badge&logo=nodedotjs&logoColor=F3C567" alt="Node.js">
-<img src="https://img.shields.io/badge/MySQL-0E3B3C?style=for-the-badge&logo=mysql&logoColor=F3C567" alt="MySQL">
-<img src="https://img.shields.io/badge/MongoDB-0E3B3C?style=for-the-badge&logo=mongodb&logoColor=F3C567" alt="MongoDB">
+![Python](https://img.shields.io/badge/Python-0E3B3C?style=for-the-badge&logo=python&logoColor=F3C567)
+![C](https://img.shields.io/badge/C-0E3B3C?style=for-the-badge&logo=c&logoColor=F3C567)
+![PHP](https://img.shields.io/badge/PHP-0E3B3C?style=for-the-badge&logo=php&logoColor=F3C567)
+![JavaScript](https://img.shields.io/badge/JavaScript-0E3B3C?style=for-the-badge&logo=javascript&logoColor=F3C567)<br>
+![PyTorch](https://img.shields.io/badge/PyTorch-0E3B3C?style=for-the-badge&logo=pytorch&logoColor=F3C567)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0E3B3C?style=for-the-badge&logo=scikitlearn&logoColor=F3C567)
+![pandas](https://img.shields.io/badge/pandas-0E3B3C?style=for-the-badge&logo=pandas&logoColor=F3C567)
+![NumPy](https://img.shields.io/badge/NumPy-0E3B3C?style=for-the-badge&logo=numpy&logoColor=F3C567)<br>
+![Laravel](https://img.shields.io/badge/Laravel-0E3B3C?style=for-the-badge&logo=laravel&logoColor=F3C567)
+![React](https://img.shields.io/badge/React-0E3B3C?style=for-the-badge&logo=react&logoColor=F3C567)
+![Node.js](https://img.shields.io/badge/Node.js-0E3B3C?style=for-the-badge&logo=nodedotjs&logoColor=F3C567)
+![MySQL](https://img.shields.io/badge/MySQL-0E3B3C?style=for-the-badge&logo=mysql&logoColor=F3C567)
+![MongoDB](https://img.shields.io/badge/MongoDB-0E3B3C?style=for-the-badge&logo=mongodb&logoColor=F3C567)
