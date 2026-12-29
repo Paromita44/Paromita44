@@ -7,7 +7,7 @@ In **split learning**, a neural network is cut in two: one part runs on your dev
 ## Research
 
 **[Adaptive Adversaries in Split Learning Across Heterogeneous Devices](https://github.com/M-A-Lopa/Adaptive-Adversaries-in-Split-Learning-Across-Heterogeneous-Devices)**<br>
-Undergraduate team thesis in PyTorch. I worked on the attacks (FSHA, PCAT, property and membership inference), the differentially private baselines and the multi-client experiments.
+Undergraduate team thesis in PyTorch. We study how split learning can be attacked, and how to protect it, when many different devices train together. My work covers both sides: implementing attacks, building and testing defences, running multi-device experiments and analysing the results.
 
 ## Projects
 
