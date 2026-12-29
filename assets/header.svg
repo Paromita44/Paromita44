@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" role="img" aria-labelledby="t d">
+<title id="t">Paromita Paul Katha</title>
+<desc id="d">Banner with a small neural network split between three devices and a server, with data moving across the cut.</desc>
+<style>
+text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,'Helvetica Neue',Arial,sans-serif}
+.name{font-size:58px;font-weight:700;fill:#F8EFDF;letter-spacing:-1px}
+.sub{font-size:23px;fill:#BFD9D3}
+.lab{font-size:17px;fill:#BFD9D3}
+.cut{font-size:17px;fill:#FF9A76;font-weight:600}
+.w{stroke:#3E7F7A;stroke-width:1.5;fill:none}
+.p{fill:#FF8259}
+.q{fill:#F3C567}
+.cutline{stroke:#FF8259;stroke-width:3;stroke-dasharray:9 9;animation:c 1.6s linear infinite}
+@keyframes c{to{stroke-dashoffset:-36}}
+@media (prefers-reduced-motion:reduce){.cutline{animation:none}.p,.q{display:none}}
+</style>
+<rect width="1200" height="380" rx="18" fill="#0E3B3C"/>
+<g transform="translate(64 0)">
+<text class="name" x="0" y="166">Paromita Paul Katha</text>
+<text class="sub" x="2" y="212">Computer Science, BRAC University</text>
+<text class="sub" x="2" y="246">Security and privacy in split learning</text>
+</g>
+<path class="w" d="M730 95L840 140"/><path class="w" d="M730 95L840 230"/><path class="w" d="M730 185L840 140"/><path class="w" d="M730 185L840 230"/><path class="w" d="M730 275L840 140"/><path class="w" d="M730 275L840 230"/><path class="w" d="M840 140L980 95"/><path class="w" d="M840 140L980 155"/><path class="w" d="M840 140L980 215"/><path class="w" d="M840 140L980 275"/><path class="w" d="M840 230L980 95"/><path class="w" d="M840 230L980 155"/><path class="w" d="M840 230L980 215"/><path class="w" d="M840 230L980 275"/><path class="w" d="M980 95L1070 125"/><path class="w" d="M980 95L1070 185"/><path class="w" d="M980 95L1070 245"/><path class="w" d="M980 155L1070 125"/><path class="w" d="M980 155L1070 185"/><path class="w" d="M980 155L1070 245"/><path class="w" d="M980 215L1070 125"/><path class="w" d="M980 215L1070 185"/><path class="w" d="M980 215L1070 245"/><path class="w" d="M980 275L1070 125"/><path class="w" d="M980 275L1070 185"/><path class="w" d="M980 275L1070 245"/><path class="w" d="M1070 125L1140 185"/><path class="w" d="M1070 185L1140 185"/><path class="w" d="M1070 245L1140 185"/><circle cx="730" cy="95" r="17" fill="#F3C567"/><circle cx="730" cy="185" r="13" fill="#F3C567"/><circle cx="730" cy="275" r="9" fill="#F3C567"/><circle cx="840" cy="140" r="12" fill="#F8EFDF"/><circle cx="840" cy="230" r="12" fill="#F8EFDF"/><circle cx="980" cy="95" r="12" fill="#46B5A6"/><circle cx="980" cy="155" r="12" fill="#46B5A6"/><circle cx="980" cy="215" r="12" fill="#46B5A6"/><circle cx="980" cy="275" r="12" fill="#46B5A6"/><circle cx="1070" cy="125" r="12" fill="#46B5A6"/><circle cx="1070" cy="185" r="12" fill="#46B5A6"/><circle cx="1070" cy="245" r="12" fill="#46B5A6"/><circle cx="1140" cy="185" r="15" fill="#46B5A6"/><path class="cutline" d="M910 62V308"/><text class="cut" x="910" y="46" text-anchor="middle">cut layer</text><text class="lab" x="785" y="336" text-anchor="middle">devices</text><text class="lab" x="1060" y="336" text-anchor="middle">server</text><circle class="p" r="6" opacity="0"><animateMotion dur="4.8s" begin="0.0s" repeatCount="indefinite" path="M730 95L840 140L980 155L1070 125L1140 185"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.94;1" dur="4.8s" begin="0.0s" repeatCount="indefinite"/></circle><circle class="q" r="6" opacity="0"><animateMotion dur="4.8s" begin="1.2s" repeatCount="indefinite" path="M730 185L840 230L980 215L1070 245L1140 185"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.94;1" dur="4.8s" begin="1.2s" repeatCount="indefinite"/></circle><circle class="p" r="6" opacity="0"><animateMotion dur="4.8s" begin="2.4s" repeatCount="indefinite" path="M730 275L840 230L980 275L1070 185L1140 185"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.94;1" dur="4.8s" begin="2.4s" repeatCount="indefinite"/></circle><circle class="q" r="6" opacity="0"><animateMotion dur="4.8s" begin="3.5999999999999996s" repeatCount="indefinite" path="M730 185L840 140L980 95L1070 125L1140 185"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.94;1" dur="4.8s" begin="3.5999999999999996s" repeatCount="indefinite"/></circle>
+</svg>
