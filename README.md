@@ -1,6 +1,6 @@
 <img src="assets/header.svg" width="100%" alt="Paromita Paul Katha. Computer Science, BRAC University. Security and privacy in split learning. The drawing shows a neural network split between three devices and a server.">
 
-<p align="center"><b><a href="#about-me">About me</a></b> &nbsp;·&nbsp; <b><a href="#research">Research</a></b> &nbsp;·&nbsp; <b><a href="#projects">Projects</a></b> &nbsp;·&nbsp; <b><a href="#tools">Tools</a></b></p>
+<p align="center"><b><a href="#about-me">About me</a></b> &nbsp;·&nbsp; <b><a href="#research">Research</a></b> &nbsp;·&nbsp; <b><a href="#projects">Projects</a></b> &nbsp;·&nbsp; <b><a href="#tools">Tools</a></b> &nbsp;·&nbsp; <b><a href="#contact">Contact</a></b></p>
 
 ## About me
 
@@ -71,3 +71,7 @@ Undergraduate team thesis in PyTorch. We study how split learning can be attacke
 <tr><td><b>Web</b></td><td><img src="https://img.shields.io/badge/Laravel-0E3B3C?style=for-the-badge&logo=laravel&logoColor=F3C567" alt="Laravel"> <img src="https://img.shields.io/badge/React-0E3B3C?style=for-the-badge&logo=react&logoColor=F3C567" alt="React"> <img src="https://img.shields.io/badge/Node.js-0E3B3C?style=for-the-badge&logo=nodedotjs&logoColor=F3C567" alt="Node.js"></td></tr>
 <tr><td><b>Databases</b></td><td><img src="https://img.shields.io/badge/MySQL-0E3B3C?style=for-the-badge&logo=mysql&logoColor=F3C567" alt="MySQL"> <img src="https://img.shields.io/badge/MongoDB-0E3B3C?style=for-the-badge&logo=mongodb&logoColor=F3C567" alt="MongoDB"></td></tr>
 </table>
+
+## Contact
+
+Email me at [paromitapaul101@gmail.com](mailto:paromitapaul101@gmail.com) about research or projects.
