@@ -1,6 +1,6 @@
 <img src="assets/header.svg" width="100%" alt="Paromita Paul Katha. Computer Science, BRAC University. Security and privacy in split learning. The drawing shows a neural network split between three devices and a server.">
 
-Hi, I'm Paromita, a final-year Computer Science student from Bangladesh.
+Hi, I'm Paromita, a final-year Computer Science student at **BRAC University**, Bangladesh.
 
 In **split learning**, a neural network is cut in two: one part runs on your device, the other on a server. Your raw data never leaves the device, but the signals crossing the cut can still leak it. My research looks at how attackers use those signals and how to stop them.
 
